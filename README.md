@@ -1,46 +1,54 @@
 <p align="center">
-  <img src="assets/branding/mandrake-logo-1024.png" width="160" alt="Mandrake logo">
+  <img src="assets/branding/mandrake-logo-1024.png" width="160" alt="Mandrake 2.0: Sovereign logo">
 </p>
 
 <h1 align="center">Mandrake</h1>
 
 <p align="center">
-  <strong>PS1 emulation for PS5 homebrew, on a cover-flow shelf, in Nightshade's black and red.</strong>
+  <strong>PlayStation 1 emulation for PS5 homebrew on a 3D cover-flow shelf — styled in Project Quicksilver obsidian and crimson.</strong>
 </p>
 
 <p align="center">
-  Formerly Nightshade Station
+  <sub>Formerly Nightshade Station · Title ID <code>PPSA98510</code></sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Oliv3rmoon/Mandrake/releases"><img src="https://img.shields.io/github/v/release/Oliv3rmoon/Mandrake?include_prereleases" alt="Latest release"></a>
-  <a href="https://discord.gg/pSqgRU3YP9"><img src="https://img.shields.io/badge/discord-join%20nightly-5865F2?logo=discord&logoColor=white" alt="Discord: join nightly"></a>
-  <a href="https://github.com/Oliv3rmoon/Mandrake/stargazers"><img src="https://img.shields.io/github/stars/Oliv3rmoon/Mandrake?style=social" alt="GitHub stars"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue" alt="License: GPL-3.0-or-later"></a>
-  <a href="https://buymeacoffee.com/oliv3rmoon"><img src="https://img.shields.io/badge/buy%20me%20a%20coffee-e5484d?logo=buymeacoffee&logoColor=white" alt="Buy me a coffee"></a>
+  <a href="https://github.com/Oliv3rmoon/Mandrake/releases"><img src="https://img.shields.io/github/v/release/Oliv3rmoon/Mandrake?include_prereleases&style=for-the-badge&color=e82252&labelColor=12131b&label=PUBLIC%20BUILD" alt="Latest public build"></a>
+  <a href="https://discord.gg/pSqgRU3YP9"><img src="https://img.shields.io/badge/NIGHTLY-DISCORD-924eff?style=for-the-badge&logo=discord&logoColor=white&labelColor=12131b" alt="Discord: join nightly"></a>
+  <a href="https://nightly-insider.nightly-ps5.workers.dev"><img src="https://img.shields.io/badge/NIGHTLY-INSIDER-e82252?style=for-the-badge&labelColor=12131b" alt="nightly insider"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/LICENSE-GPL--3.0-6b7280?style=for-the-badge&labelColor=12131b" alt="License: GPL-3.0-or-later"></a>
+  <a href="https://buymeacoffee.com/oliv3rmoon"><img src="https://img.shields.io/badge/SUPPORT-BUY%20A%20COFFEE-e82252?style=for-the-badge&logo=buymeacoffee&logoColor=white&labelColor=12131b" alt="Buy me a coffee"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Oliv3rmoon/Mandrake/releases/latest"><strong>Download the latest release</strong></a><br>
-  Test builds are on the <a href="https://github.com/Oliv3rmoon/Mandrake/releases">Releases page</a>, marked pre-release.
+  <a href="https://github.com/Oliv3rmoon/Mandrake/releases/latest"><strong>Download full release (1.6.1)</strong></a> ·
+  <a href="https://github.com/Oliv3rmoon/Mandrake/releases">All releases &amp; pre-releases (up to 1.8.1)</a> ·
+  <a href="https://discord.gg/pSqgRU3YP9">Join nightly</a>
 </p>
 
-<p align="center">If Mandrake works for you, a ⭐ helps other PS5 owners find it.</p>
+> [!IMPORTANT]
+> **Project Quicksilver Public Rollout — Mandrake 2.0: Sovereign (`PPSA98510`) is coming soon alongside Nightshade 2.**
+> Mandrake 2.0 is in active development *(physical PS5 verification pending)* with a hardened PS5 self-updater, **NightMount 2.0** X-Ray & fan telemetry integration, `120 Hz` & BFI pacing with offline shareable **`NS2-MK-...` Preset Codes**, the **Project Quicksilver Sovereign** glass shelf, **18 offline Living Seasons**, **DualSense battery % HUD**, authenticated LAN phone companion, Rest Mode teardown hardening, and **one-click redacted diagnostics export** — while keeping `/data/SwanStationPS5` memory cards, saves, states, covers, and settings intact.
+> **Current live builds:** Full release **[1.6.1](https://github.com/Oliv3rmoon/Mandrake/releases/tag/1.6.1)** and dual-core pre-releases **[1.7.0](https://github.com/Oliv3rmoon/Mandrake/releases/tag/1.7.0)**, **[1.8.0](https://github.com/Oliv3rmoon/Mandrake/releases/tag/1.8.0)**, and **[1.8.1](https://github.com/Oliv3rmoon/Mandrake/releases/tag/1.8.1)** stay live on GitHub Releases alongside their matching GPL Corresponding Source archives (`Mandrake-*-source.tar.gz`) and `SHA256SUMS`.
 
-Mandrake is a PlayStation 1 emulator that installs as an app on the PS5 home screen, and a Nightshade app by **[Oliv3rmoon](https://github.com/Oliv3rmoon)**. Your games sit on a cover-flow shelf, run at up to 16x resolution through Vulkan, and come from the console, a drive, an NFS share, an NTFS disk or your own discs. The latest release is **1.6.1**; what changed is in the [changelog](docs/CHANGELOG.md).
+<p align="center"><sub>If Mandrake works for you, a ⭐ on GitHub helps other PS5 owners find it.</sub></p>
+
+---
+
+Mandrake is a PlayStation 1 emulator that installs as an app on the PS5 home screen, and a Nightshade app by **[Oliv3rmoon](https://github.com/Oliv3rmoon)**. Your games sit on a cover-flow shelf, run at up to 16x resolution through Vulkan, and come from the console, a drive, an NFS share, an NTFS disk or your own discs. The latest full release is **[1.6.1](https://github.com/Oliv3rmoon/Mandrake/releases/tag/1.6.1)**, and test pre-releases go up to **[1.8.1](https://github.com/Oliv3rmoon/Mandrake/releases/tag/1.8.1)**; full history is in the [changelog](docs/CHANGELOG.md).
 
 > [!NOTE]
-> **1.7.0 and 1.8.0 are test releases.** They add a second emulator and put the picture settings on both. They are built and checked by the host tests and have not been run on a console yet. They are marked pre-release on the [Releases](https://github.com/Oliv3rmoon/Mandrake/releases) page: try them, and tell me what breaks.
+> **1.7.0, 1.8.0, and 1.8.1 are test pre-releases.** They add **Beetle PSX** as a second selectable emulator core, bring shaders, AMD FSR/CAS, generated frames, and supersampling to both cores, and add the `nightly` Discord info screen in `1.8.1`. They passed host checks without prior physical PS5 verification — try them from the [Releases](https://github.com/Oliv3rmoon/Mandrake/releases) page and report any issues.
 
 ## Why Mandrake
 
 - **A shelf for your games.** Cover flow with 3D jewel cases and a reflection under every cover. Covers are matched by each disc's serial and download on the console, or use your own. It plays `.cue`/`.bin`, `.chd`, `.pbp` (multi-disc too), `.iso`, `.img`, `.mdf`, `.ccd` and `.m3u` playlists.
-- **Two emulators, chosen per game** *(test releases 1.7.0 and 1.8.0)*. Every game runs on the default emulator; set **Settings > System > Emulator** to **Beetle PSX** (slower, closer to the real console) for one game or for all of them when a game runs badly. In 1.8.0 the shaders, AMD FSR and CAS, generated frames and supersampling work on both, and each keeps its own saves.
+- **Two emulators, chosen per game** *(pre-releases 1.7.0–1.8.1 and upcoming 2.0)*. Every game runs on the default SwanStation core; set **Settings > System > Emulator** to **Beetle PSX** (slower, closer to original hardware) for one game or all of them when a game has issues. Shaders, AMD FSR and CAS, generated frames and supersampling work on both, and each keeps its own saves.
 - **Sharp on a 4K TV.** Up to 16x internal resolution with PGXP to keep polygons still, CRT, NTSC and LCD shaders, AMD FSR 3 frame generation, widescreen, and scanlines.
 - **Play from wherever your games are.** Drives (a USB or extended drive), NFS shares, NTFS disks, and your own PS1 discs from a USB CD drive, copied to `.bin` and `.cue` and added to the shelf. A disc daemon does it with the app closed.
 - **Everything around the game.** RetroAchievements with hardcore mode, cheats found and downloaded for each game, ten save-state slots with pictures, quick resume, rewind and fast forward, profiles, a memory card manager, and settings from your phone.
-- **Nightshade's look.** The default theme is black and red, with near-black panels, one red accent and a low red glow in the sky. Classic, Neon Arcade, Memory Card, Memory Card Dark, Record Shelf and Grayrat are still in **Settings > Library > Theme**.
-- **Updates from its own releases.** It asks this repository for a newer release and installs it, after checking `PPSA98510.zip` against `SHA256SUMS`. Your memory cards, saves, save states, covers and settings carry over.
+- **Nightshade's look.** Black glass panels and a crimson accent today (upgrading to the sculpted **Project Quicksilver Sovereign** glass shelf and emblem in 2.0), with Classic, Neon Arcade, Memory Card, Memory Card Dark, Record Shelf and Grayrat still in **Settings > Library > Theme**.
+- **Updates from its own releases.** Checks this repository for a newer release and installs it after checking `PPSA98510.zip` against `SHA256SUMS`. Your memory cards, saves, save states, covers and settings carry over.
 
 ## Mandrake and SwanStationPS5
 
@@ -48,35 +56,29 @@ Mandrake installs over SwanStationPS5, so here is where they differ. A dash mean
 
 | | Mandrake | SwanStationPS5 |
 | --- | --- | --- |
-| Latest release | 1.6.1 (1.7.0 and 1.8.0 are test releases) | 1.6.1 |
-| Emulators | SwanStation, and Beetle PSX per game (test releases, 1.7.0 and later) | SwanStation only |
-| Shaders, frame generation, supersampling | Yes, on both emulators in the 1.8.0 test release | Yes, on SwanStation |
+| Latest releases | 1.6.1 full (1.7.0–1.8.1 pre-releases; 2.0 upcoming) | 1.6.x |
+| Emulators | SwanStation, and Beetle PSX per game (1.7.0+) | SwanStation only |
+| Shaders, frame generation, supersampling | Yes, on both emulators (1.8.0+) | Yes, on SwanStation |
 | Game Boy LCD shader | Kept | Removed in 1.6.0 |
-| Default theme | Nightshade, black and red | Neon Arcade |
+| Default theme | Nightshade black & red (Project Quicksilver Sovereign in 2.0) | Neon Arcade |
 | Installs from Nightshade's Settings > Apps | Yes | — |
 | Where updates come from | This repository's GitHub releases | darkxex's GitHub releases |
 | Title ID and data folder | `PPSA98510`, `/data/SwanStationPS5` | The same |
 | Games, drives, NFS, NTFS, USB CD drive, RetroAchievements, cheats, PC tool | The same | The same |
 
-## nightly insider
-
-**nightly insider** is early access to the Nightshade family's new builds for members of nightly on Discord. For now it covers Nightshade and Dulcamara: Nightshade builds after v1.010.012 and Dulcamara builds after 0.2.12 go to insiders first and are published on GitHub for everyone about two months later. Mandrake's releases come out here as before.
-
-To become one, join [nightly on Discord](https://discord.gg/pSqgRU3YP9), verify, run `/rank Tester` in #bot-commands, then sign in with Discord at [nightly-insider.nightly-ps5.workers.dev](https://nightly-insider.nightly-ps5.workers.dev) to get your code.
-
 ## Install
 
 1. Close the app if it is running.
-2. Download `PPSA98510.zip` from the [latest release](https://github.com/Oliv3rmoon/Mandrake/releases/latest) and unzip it. For a test release, take it from the [Releases](https://github.com/Oliv3rmoon/Mandrake/releases) page instead.
+2. Download `PPSA98510.zip` from the [latest release](https://github.com/Oliv3rmoon/Mandrake/releases/latest) and unzip it. For a test release (`1.7.0`–`1.8.1`), grab it from the [Releases](https://github.com/Oliv3rmoon/Mandrake/releases) page instead.
 3. Copy its `PPSA98510` folder over your current one (usually `/data/homebrew/PPSA98510`), replacing the files, with permissions `777` as [Getting started](docs/GUIDE.md#getting-started) describes. Nightshade's **Settings > Apps** can install it for you instead.
 
-It keeps the original's title ID, so it installs over the original and your memory cards, saves, save states, covers and settings stay as they are (they live in `/data/SwanStationPS5`). The home screen calls it **Mandrake**. At its first start it asks, as after every update, whether to start from the factory settings: **✕** does, and opens in the Nightshade theme; **○** keeps your settings, theme included (pick **Nightshade** in Settings > Library > Theme). The original's updater reads another repository's releases, so this first Mandrake is copied by hand; from it on, **Settings > About > Check for updates** installs the newest full release. To go back, copy an [official release](https://github.com/darkxex/SwanStationPS5/releases) over it the same way.
+It keeps the original's title ID, so it installs over the original and your memory cards, saves, save states, covers and settings stay as they are (they live in `/data/SwanStationPS5`). The home screen calls it **Mandrake**. At its first start it asks, as after every update, whether to start from factory settings: **✕** does, and opens in the Nightshade theme; **○** keeps your settings, theme included (pick **Nightshade** in Settings > Library > Theme). From there on, **Settings > About > Check for updates** installs the newest full release. To go back, copy an [official release](https://github.com/darkxex/SwanStationPS5/releases) over it the same way.
 
 Mandrake ships no games and no BIOS: use dumps of discs and consoles you own. New to it? [Getting started](docs/GUIDE.md#getting-started) covers the games folder, the BIOS and unlocking `/data`.
 
 ## Docs
 
-- **[Guide](docs/GUIDE.md):** [Getting started](docs/GUIDE.md#getting-started) · [Folders for games and BIOS](docs/GUIDE.md#supported-folders-for-games-and-bios) · [Second emulator](docs/GUIDE.md#beetle-psx-the-second-emulator) · [USB CD drive](docs/GUIDE.md#playing-from-a-usb-cd-drive) · [NFS](docs/GUIDE.md#games-on-an-nfs-server) · [NTFS](docs/GUIDE.md#games-on-an-ntfs-disk) · [Covers](docs/GUIDE.md#covers-for-games-without-one) · [Controls](docs/GUIDE.md#controls) · [Settings](docs/GUIDE.md#settings) · [RetroAchievements](docs/GUIDE.md#retroachievements) · [Cheats](docs/GUIDE.md#cheats) · [PC tool](docs/GUIDE.md#pc-tool) · [Known limitations](docs/GUIDE.md#known-limitations) · [Building from source](docs/GUIDE.md#building-from-source)
+- **[Guide](docs/GUIDE.md):** [Getting started](docs/GUIDE.md#getting-started) · [Folders for games and BIOS](docs/GUIDE.md#supported-folders-for-games-and-bios) · [Second emulator](docs/GUIDE.md#beetle-psx-the-second-emulator) · [USB CD drive](docs/GUIDE.md#playing-from-a-usb-cd-drive) · [NFS](docs/GUIDE.md#games-on-an-nfs-server) · [NTFS](docs/GUIDE.md#games-on-an-ntfs-disk) · [Covers](docs/GUIDE.md#covers-for-games-without-one) · [Controls](docs/GUIDE.md#controls) · [Settings](docs/GUIDE.md#settings) · [RetroAchievements](docs/GUIDE.md#retroachievements) · [Cheats](docs/GUIDE.md#cheats) · [PC tool](docs/GUIDE.md#pc-tool) · [Known limitations](docs/GUIDE.md#known-limitations) · [Building from source](docs/GUIDE.md#building-from-source) *(complete matching GPL Corresponding Source archives ship alongside every binary release on [GitHub Releases](https://github.com/Oliv3rmoon/Mandrake/releases))*.
 - **[Changelog](docs/CHANGELOG.md)**, [Privacy policy](PRIVACY.md), [Third-party notices](THIRD_PARTY_NOTICES.md) and [Contributing](CONTRIBUTING.md).
 
 ## Requests, bugs and support
@@ -87,21 +89,27 @@ Mandrake ships no games and no BIOS: use dumps of discs and consoles you own. Ne
 
 ## The Nightshade family
 
-Mandrake is one of seven repositories in the Nightshade family, all by [Oliv3rmoon](https://github.com/Oliv3rmoon): the same black-and-red look, one Discord.
+<p align="center">
+  <img src="docs/media/quicksilver-family-rollout.jpg" width="100%" alt="Project Quicksilver — The Nightshade Family Rollout: all seven sculpted obsidian-glass PS5 homebrew apps">
+</p>
 
-| App | What it is |
-| --- | --- |
-| [**Nightshade**](https://github.com/Oliv3rmoon/Nightshade) | The Switch emulator for PS5 homebrew |
-| [**Physalis**](https://github.com/Oliv3rmoon/Physalis) | Live TV, movies and Plex on the PS5 |
-| [**Datura**](https://github.com/Oliv3rmoon/Datura) | Game streaming from your PC to the PS5 |
-| **Mandrake** (this repo) | PS1 emulation, with two emulators |
-| [**Dulcamara**](https://github.com/Oliv3rmoon/Dulcamara) | RPG Maker 2000 and 2003 games, and Ren'Py visual novels |
-| [**Solanum**](https://github.com/Oliv3rmoon/Solanum) | A store for open-source PS5 homebrew, with its catalog [on the web](https://oliv3rmoon.github.io/Solanum-Catalog/) |
-| [**Belladonna**](https://github.com/Oliv3rmoon/Belladonna) | Nightshade's PS5 Vulkan driver |
+All eight public repositories and **NightMount 2.0** by **[Oliv3rmoon](https://github.com/Oliv3rmoon)** are upgrading together under **Project Quicksilver** — one obsidian visual language, one Discord ([nightly](https://discord.gg/pSqgRU3YP9)):
+
+| App | What it is | Title ID / Role |
+| --- | --- | --- |
+| [**Nightshade 2**](https://github.com/Oliv3rmoon/Nightshade) | Multi-system PS5 emulator hub (**Switch runs on PS5 today**; 31 systems in development, 2 planned). | `PPSA99008` |
+| [**Dulcamara**](https://github.com/Oliv3rmoon/Dulcamara) | RPG Maker 2000/2003 & Ren'Py visual novel player — **Dulcamara 3.0: Nocturne** upcoming. | `PPSA75483` |
+| [**Physalis**](https://github.com/Oliv3rmoon/Physalis) | Live TV, IPTV playlists, Xtream, MPEG-2, and Plex — **Physalis 2.0: Lantern** upcoming. | `PPSA99003` |
+| [**Datura**](https://github.com/Oliv3rmoon/Datura) | Moonlight PC-to-PS5 game streaming up to 4K 120 FPS — **Datura 2.0: Moonbeam** upcoming. | `PPSA99002` |
+| **Mandrake** *(this repo)* | PlayStation 1 emulation with SwanStation & Beetle PSX — **Mandrake 2.0: Sovereign** upcoming. | `PPSA98510` |
+| [**Solanum**](https://github.com/Oliv3rmoon/Solanum) ([catalog](https://oliv3rmoon.github.io/Solanum-Catalog/)) | Open-source PS5 homebrew store backed by 154 SHA-256-pinned apps — **Solanum 1.0: Herbarium** upcoming. | `PPSA76526` |
+| [**Petunia**](https://github.com/Oliv3rmoon/Petunia) | Native PS5 internet radio client powered by Radio Browser — **Petunia 1.0: Resonance** upcoming. | `PPSA99017` |
+| [**Belladonna 2.0**](https://github.com/Oliv3rmoon/Belladonna) | Nightshade 2's PS5 Vulkan/RADV graphics and frame-pacing stack. | driver library |
+| **NightMount 2.0** *(coming with Nightshade 2)* | Drop-in GPL-3.0 Nightshade Edition upgrade of ShadowMountPlus 1.7 with X-Ray telemetry, bounded fan cooling, and home-screen forwarders *(PS5 verification pending)*. | PS5 ELF daemon |
 
 ## Built on
 
-[SwanStationPS5](https://github.com/darkxex/SwanStationPS5) 1.5.9 by darkxex, with the fixes of its 1.6.1, running [SwanStation](https://github.com/libretro/swanstation) and, in the 1.7.0 and 1.8.0 test releases, [Beetle PSX](https://github.com/libretro/beetle-psx-libretro).
+[SwanStationPS5](https://github.com/darkxex/SwanStationPS5) 1.5.9 by darkxex, with the fixes of its 1.6.1, running [SwanStation](https://github.com/libretro/swanstation) and, in 1.7.0 and later, [Beetle PSX](https://github.com/libretro/beetle-psx-libretro).
 
 ## Credits
 
@@ -110,7 +118,7 @@ SwanStationPS5 started as a fork of [PSXS5](https://github.com/SynoPiia/PSXS5) b
 * **The SwanStation and DuckStation contributors**, for [SwanStation](https://github.com/libretro/swanstation), the emulator SwanStationPS5 runs.
 * **Mednafen's authors and the Beetle PSX contributors**, for [Beetle PSX](https://github.com/libretro/beetle-psx-libretro), Mandrake's second emulator, and **the PCSX-Redux authors** for the OpenBIOS built into it.
 * **Mihawk-99**, for the PS5 port of Mesa's RADV Vulkan driver.
-* **BlackBearReloaded**, for [ps5-native-app-boilerplate](https://github.com/blackbearreloaded/ps5-native-app-boilerplate), the build pipeline, runtime and deploy tooling that turn SwanStationPS5 into a home-screen app.
+* **BlackBearReloaded**, for [ps5-native-app-boilerplate](https://github.com/LedyBacer/ps5-native-app-boilerplate), the build pipeline, runtime and deploy tooling that turn SwanStationPS5 into a home-screen app.
 * **John Törnblom**, for the [ps5-payload-dev](https://github.com/ps5-payload-dev) SDK, and PacBrew's SDL2 and libcurl ports.
 * **SvenGDK**, for [SharpProspero](https://github.com/SvenGDK/SharpProspero), whose ELF converter and FSELF writer sign `eboot.bin`.
 * **The etaHEN team**, for [etaHEN](https://github.com/etaHEN/etaHEN): the HEN, its FTP server and ELF loader, and the on-demand jailbreak SwanStationPS5 asks for to reach `/data`. Thanks also to the kstuff authors and maintainers.
@@ -146,7 +154,7 @@ Thanks to the testers in the nightly Discord who try every test build and send l
 
 ## License
 
-Mandrake is an unofficial release. SwanStationPS5 is made by darkxex and its contributors; neither they nor Sony endorse Mandrake. It is free software under the GNU General Public License, version 3 or later, as SwanStationPS5 is ([LICENSE](LICENSE)).
+Mandrake is an unofficial release. SwanStationPS5 is made by darkxex and its contributors; neither they nor Sony endorse Mandrake. It is free software under the GNU General Public License, version 3 or later, as SwanStationPS5 is ([LICENSE](LICENSE)). Complete matching Corresponding Source archives ship alongside every binary release on [GitHub Releases](https://github.com/Oliv3rmoon/Mandrake/releases).
 
 [Privacy policy](PRIVACY.md) · [Third-party notices and shipped cores](THIRD_PARTY_NOTICES.md)
 
@@ -160,4 +168,4 @@ SwanStationPS5 doesn't include and won't provide BIOS files, games or keys. Only
 
 ## Help it grow
 
-Like Mandrake? **[Star it](https://github.com/Oliv3rmoon/Mandrake)** and **[join the Discord](https://discord.gg/pSqgRU3YP9)**.
+Like Mandrake? **[Star it](https://github.com/Oliv3rmoon/Mandrake)** and **[join nightly on Discord](https://discord.gg/pSqgRU3YP9)**.
